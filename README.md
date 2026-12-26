@@ -2,10 +2,12 @@
 
 > **Real-time acoustic monitoring for forests: detect chainsaws, gunshots, and fire using classical ML and deep learning — side by side.**
 
+
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.39%2B-FF4B4B?logo=streamlit)](https://streamlit.io/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-F7931E?logo=scikitlearn)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+![EcoGuard](preview-ecoguard.png)
 
 ---
 
